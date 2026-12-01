@@ -121,6 +121,12 @@ people:
       webpage:  "https://math.wustl.edu/people/jiasong-zhu"
 
 pubs:
+    - title:    "Multi-layer displacement: interpolating moving fronts from few snapshots with low-rank neural representations"
+      author:   "S. Dhar, D. Rim, X. Yuan"
+      journal:  "Preprint"
+      arxiv:    "https://arxiv.org/abs/2611.38521"
+      year:     "2026"
+
     - title:    "Spatially local mini-batching for implicit neural representations"
       author:   "M. Choi, S. Dhar, H. Kwon, K. Lee, D. Rim"
       journal:  "Preprint"
